@@ -1,0 +1,1 @@
+이 곳은 MinJae 의 Wiki 입니다!
